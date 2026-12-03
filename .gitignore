@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+实验结果/
+实验二结果/
+运行结果.json
+抽取结果.json
+data/
